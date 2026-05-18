@@ -1,26 +1,35 @@
-# TaskFlow Mobile
+# TaskFlow Mobile 📱
 
-Aplicativo mobile para gerenciamento de tarefas desenvolvido com Python + Flet.
+Aplicativo mobile de gerenciamento de tarefas desenvolvido em Python usando Flet.
 
 ## Funcionalidades
 
-✔ Adicionar tarefas  
-✔ Marcar tarefas concluídas  
-✔ Contador de tarefas  
-✔ Interface simples e moderna  
+✅ Adicionar tarefas  
+✅ Marcar tarefas concluídas  
+✅ Contador de tarefas  
+✅ Interface simples  
+
+## Preview do App
+
+![App](assets/app%20png.png)
 
 ## Tecnologias
 
 - Python
 - Flet
-
-## Preview
-
-![App](assets/screenshots/app.png)
+- Git
+- GitHub
 
 ## Como executar
 
 Instalar dependências:
 
-```bash
 pip install -r requirements.txt
+
+Executar:
+
+python main.py
+
+## Autor
+
+Roger Belchior Marcilio
